@@ -1,6 +1,8 @@
-# 7812 恒流源 Rev B
+# 中国石油大学（华东）模电大作业
 
-**《模拟电子技术》课程设计 · 第 10 题 · 用 7812 制作 0.5 A 恒流源**
+**《模拟电子技术》课程设计 · 第 10 题 · 用 7812 制作 0.5 A 恒流源（Rev B）**
+
+[下载 Rev B 完整工程包](https://github.com/Pavel-Embeded/cc7812-revb/releases/download/RevB/CC7812_RevB_Release.zip) · [查看发布记录](https://github.com/Pavel-Embeded/cc7812-revb/releases/tag/RevB)
 
 将隔离变压器的 20 V 交流副边经全波整流和电容滤波，用 7812 与两只功率电阻设定约 0.5 A 的负载电流。双层直插板通过 J3 在板载自测和外接负载之间切换。
 
