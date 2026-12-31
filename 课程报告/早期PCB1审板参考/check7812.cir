@@ -1,0 +1,75 @@
+* 7812 current source | PCB1 | DC reference node 0 = bridge negative = J2.2
+* LTspice transient test. Isolated low voltage side only. No connection to mains.
+* Values inferred from PCB silk: U1 7812, RS 24 ohm, RL 15 ohm. Other values are assumptions.
+* Model for investigating headroom, current sharing, steady-state heat and charging pulses.
+* The 7812 below is behavioral, with a 12 V setpoint, 2 V typical dropout and 4.3 mA reference current.
+* No electrothermal response, protection foldback, real loop dynamics, leakage inductance or tolerances.
+* To display only the reference case replace the .step line by .param K=1
+* K  / sine rms / C1 / board load / extra load / series resistance / RS
+* 1    20       3300u   15     open   0.8   24
+* 2    18       3300u   15     open   0.8   24
+* 3    18       1200u   15     open   0.8   24
+* 4    20       1200u   15     open   0.8   24
+* 5    20       2200u   15     open   0.8   24
+* 6    20       3300u   15       15   0.8   24
+* 7    20       3300u   10     open   0.8   24
+* 8    20       3300u    5     open   0.8   24
+* 9    20       3300u   20     open   0.8   24
+* 10   20       3300u    0.1   open   0.8   24  (calculation only)
+* 11   22       3300u   15     open   0.8   24
+* 12   18       4700u   15     open   0.8   24
+* 13   20       4700u   15     open   0.8   24
+* 14   18       3300u   15     open   0.25  24
+* 15   20       3300u   15     open   1.5   24
+* 16   20       3300u   15     open   0.8   24.2
+.step param K 1 16 1
+.param Ur=if(K==11,22,if(K==2 | K==3 | K==12 | K==14,18,20))
+.param Cbulk=if(K==3 | K==4,1200u,if(K==5,2200u,if(K==12 | K==13,4700u,3300u)))
+.param Rload=if(K==7,10,if(K==8,5,if(K==9,20,if(K==10,0.1,15))))
+.param Rextval=if(K==6,15,1G) Rsource=if(K==14,0.25,if(K==15,1.5,0.8))
+.param Rset=if(K==16,24.2,24) Vset=12 Vdrop=2 Iref=4.3m
+* Secondary Thevenin voltage and series resistance including fuse and wiring
+Vsec S AC2 SINE(0 {sqrt(2)*Ur} 50)
+Rsec S AC1 {Rsource}
+Rleak AC2 0 1G
+D1 AC1 F Drect
+D2 AC2 F Drect
+D3 0 AC1 Drect
+D4 0 AC2 Drect
+.model Drect D(Is=90p Rs=40m N=1.4 Cjo=30p Tt=5u)
+C0 F 0 330n
+C1 F 0 {Cbulk} Rser=50m
+C2 L 0 100n
+C3 P L 100n
+* Three-terminal regulator surrogate. The pass element draws all load current from F.
+Bpass F P I=limit(100*(min(V(L)+Vset,V(F)-Vdrop)-V(P)),0,1.5)
+Bground F L I=Iref*limit(V(F,L)/12,0,1)
+RS P L {Rset}
+RL L 0 {Rload}
+Rext L 0 {Rextval}
+* Monitoring voltages and current proxies (1 V = 1 A or 1 W on these monitor nodes)
+Bsource EMF 0 V=V(S,AC2)
+Bterminal U2 0 V=V(AC1,AC2)
+Breg Ureg 0 V=V(P,L)
+Bhead Head 0 V=V(F,L)
+Bisec I2 0 V=-I(Vsec)
+Btotal IT 0 V=V(L)*(1/Rload+1/Rextval)
+Bchip PU 0 V=V(F,P)*I(Bpass)+V(F,L)*I(Bground)
+.save V(EMF) V(U2) V(F) V(L) V(P) V(Ureg) V(Head) V(I2) V(IT) V(PU) I(RL) I(Rext) I(RS)
+.options plotwinsize=0 numdgt=8
+.tran 0 320m 260m 5u
+.meas tran Fmin MIN V(F) from 280m to 320m
+.meas tran Fmax MAX V(F) from 280m to 320m
+.meas tran Favg AVG V(F) from 280m to 320m
+.meas tran Headmin MIN V(Head) from 280m to 320m
+.meas tran Regmin MIN V(Ureg) from 280m to 320m
+.meas tran Imin MIN V(IT) from 280m to 320m
+.meas tran Imax MAX V(IT) from 280m to 320m
+.meas tran Iavg AVG V(IT) from 280m to 320m
+.meas tran ILavg AVG I(RL) from 280m to 320m
+.meas tran IEavg AVG I(Rext) from 280m to 320m
+.meas tran Lavg AVG V(L) from 280m to 320m
+.meas tran I2rms RMS V(I2) from 280m to 320m
+.meas tran I2pk MAX V(I2) from 280m to 320m
+.meas tran PUavg AVG V(PU) from 280m to 320m
+.end

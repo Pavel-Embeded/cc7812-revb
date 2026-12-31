@@ -1,0 +1,11 @@
+# KiCad local state and autosaves
+*.kicad_prl
+*.lck
+*-backups/
+_autosave-*
+
+# Local caches and editor files
+__pycache__/
+.DS_Store
+Thumbs.db
+~$*

@@ -1,0 +1,26 @@
+{
+  "board_footprints": 26,
+  "schematic_wire_segments": 52,
+  "pcb_traces": 69,
+  "pcb_networks": 10,
+  "pcb_pad_net_assignments": 40,
+  "non_spacing_schematic_label_anchors": 3,
+  "schematic_net_labels": 29,
+  "total_holes_and_slots": 46,
+  "heatsink_slots_mm": [
+    [
+      4.0,
+      2.7
+    ],
+    [
+      4.0,
+      2.7
+    ]
+  ],
+  "board_dimensions_mm": [
+    100,
+    100
+  ],
+  "eda_converter": "Chameleon 3.2.13 bundled with LCEDA Pro 3.2.149",
+  "production_source": "Gerber_CC7812_RevB_100x100.zip from DRC-checked KiCad source"
+}

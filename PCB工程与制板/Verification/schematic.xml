@@ -1,0 +1,663 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\Users\曲梓铭\Documents\Codex\2026-12-18\new-chat-7\work\cc7812\native\CC7812_RevB.kicad_sch</source>
+    <date>2026-12-22T19:52:26+0800</date>
+    <tool>Eeschema 8.0.9</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>7812 floating 0.5 A current source</title>
+        <company/>
+        <rev>B</rev>
+        <date/>
+        <source>CC7812_RevB.kicad_sch</source>
+        <comment number="1" value="20 Vac secondary only; use isolated off-board transformer"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>4700uF / 50V</value>
+      <footprint>CC7812:CAP_18x40_P7p5</footprint>
+      <datasheet>https://jlcpcb.com/partdetail/Rubycon-50PX4700MEFC18X40/C5115284</datasheet>
+      <description>Rubycon 50PX4700MEFC18X40</description>
+      <fields>
+        <field name="Footprint">CC7812:CAP_18x40_P7p5</field>
+        <field name="Datasheet">https://jlcpcb.com/partdetail/Rubycon-50PX4700MEFC18X40/C5115284</field>
+        <field name="Description">Rubycon 50PX4700MEFC18X40</field>
+      </fields>
+      <libsource lib="CC7812" part="Cap_Polar" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CC7812_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9e92772f-8c65-58b2-89a1-dd395e28163b</tstamps>
+    </comp>
+    <comp ref="C2">
+      <value>330nF / 63V</value>
+      <footprint>CC7812:FILM_P5</footprint>
+      <description>Film 0.33 uF, body &lt;= 7.2 x 4.5 mm, lead pitch 5 mm</description>
+      <fields>
+        <field name="Footprint">CC7812:FILM_P5</field>
+        <field name="Datasheet"/>
+        <field name="Description">Film 0.33 uF, body &lt;= 7.2 x 4.5 mm, lead pitch 5 mm</field>
+      </fields>
+      <libsource lib="CC7812" part="Cap" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CC7812_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a8f8dbdb-3050-518d-bd75-cec264e1ecf5</tstamps>
+    </comp>
+    <comp ref="C3">
+      <value>100nF / 63V</value>
+      <footprint>CC7812:FILM_P5</footprint>
+      <description>Film 0.1 uF, body &lt;= 7.2 x 4.5 mm, lead pitch 5 mm</description>
+      <fields>
+        <field name="Footprint">CC7812:FILM_P5</field>
+        <field name="Datasheet"/>
+        <field name="Description">Film 0.1 uF, body &lt;= 7.2 x 4.5 mm, lead pitch 5 mm</field>
+      </fields>
+      <libsource lib="CC7812" part="Cap" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CC7812_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>798a7898-63ac-5f0e-84ef-42b1a0378b92</tstamps>
+    </comp>
+    <comp ref="D1">
+      <value>SB560</value>
+      <footprint>CC7812:DO201_12p7</footprint>
+      <datasheet>https://www.digikey.com/en/products/detail/onsemi/SB560/1052003</datasheet>
+      <description>onsemi SB560; A left, K right</description>
+      <fields>
+        <field name="Footprint">CC7812:DO201_12p7</field>
+        <field name="Datasheet">https://www.digikey.com/en/products/detail/onsemi/SB560/1052003</field>
+        <field name="Description">onsemi SB560; A left, K right</field>
+      </fields>
+      <libsource lib="CC7812" part="Diode" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CC7812_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>35bb7266-7a56-5b1c-a418-53741b86681e</tstamps>
+    </comp>
+    <comp ref="D2">
+      <value>SB560</value>
+      <footprint>CC7812:DO201_12p7</footprint>
+      <datasheet>https://www.digikey.com/en/products/detail/onsemi/SB560/1052003</datasheet>
+      <description>onsemi SB560</description>
+      <fields>
+        <field name="Footprint">CC7812:DO201_12p7</field>
+        <field name="Datasheet">https://www.digikey.com/en/products/detail/onsemi/SB560/1052003</field>
+        <field name="Description">onsemi SB560</field>
+      </fields>
+      <libsource lib="CC7812" part="Diode" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CC7812_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b1b07a12-d9fd-5d79-8253-6b50e051579e</tstamps>
+    </comp>
+    <comp ref="D3">
+      <value>SB560</value>
+      <footprint>CC7812:DO201_12p7</footprint>
+      <datasheet>https://www.digikey.com/en/products/detail/onsemi/SB560/1052003</datasheet>
+      <description>onsemi SB560; K left, A right</description>
+      <fields>
+        <field name="Footprint">CC7812:DO201_12p7</field>
+        <field name="Datasheet">https://www.digikey.com/en/products/detail/onsemi/SB560/1052003</field>
+        <field name="Description">onsemi SB560; K left, A right</field>
+      </fields>
+      <libsource lib="CC7812" part="Diode" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CC7812_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dc283db3-52f0-5ed3-9564-23f8894ed067</tstamps>
+    </comp>
+    <comp ref="D4">
+      <value>SB560</value>
+      <footprint>CC7812:DO201_12p7</footprint>
+      <datasheet>https://www.digikey.com/en/products/detail/onsemi/SB560/1052003</datasheet>
+      <description>onsemi SB560</description>
+      <fields>
+        <field name="Footprint">CC7812:DO201_12p7</field>
+        <field name="Datasheet">https://www.digikey.com/en/products/detail/onsemi/SB560/1052003</field>
+        <field name="Description">onsemi SB560</field>
+      </fields>
+      <libsource lib="CC7812" part="Diode" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CC7812_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>04ccebb4-8939-576c-adaa-c89bf18880eb</tstamps>
+    </comp>
+    <comp ref="D5">
+      <value>SB560</value>
+      <footprint>CC7812:DO201_12p7</footprint>
+      <datasheet>https://www.digikey.com/en/products/detail/onsemi/SB560/1052003</datasheet>
+      <description>Reverse discharge protection; K to FILT</description>
+      <fields>
+        <field name="Footprint">CC7812:DO201_12p7</field>
+        <field name="Datasheet">https://www.digikey.com/en/products/detail/onsemi/SB560/1052003</field>
+        <field name="Description">Reverse discharge protection; K to FILT</field>
+      </fields>
+      <libsource lib="CC7812" part="Diode" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CC7812_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d906f50e-23ec-56dc-af45-9f0814e6d6a9</tstamps>
+    </comp>
+    <comp ref="F1">
+      <value>T2A</value>
+      <footprint>CC7812:TR5_5p08</footprint>
+      <datasheet>https://www.digikey.com/en/products/detail/littelfuse-inc/37212000411/245322</datasheet>
+      <description>Littelfuse 37212000411</description>
+      <fields>
+        <field name="Footprint">CC7812:TR5_5p08</field>
+        <field name="Datasheet">https://www.digikey.com/en/products/detail/littelfuse-inc/37212000411/245322</field>
+        <field name="Description">Littelfuse 37212000411</field>
+      </fields>
+      <libsource lib="CC7812" part="Fuse" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CC7812_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e434c4d4-4c98-57e7-b0b0-712bb8af3b5e</tstamps>
+    </comp>
+    <comp ref="H1">
+      <value>M3 NPTH</value>
+      <footprint>CC7812:M3_NPTH</footprint>
+      <fields>
+        <field name="Footprint">CC7812:M3_NPTH</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="CC7812" part="Hole" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CC7812_RevB.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bed1df61-64df-5a04-8d1a-d6850c45c5fb</tstamps>
+    </comp>
+    <comp ref="H2">
+      <value>M3 NPTH</value>
+      <footprint>CC7812:M3_NPTH</footprint>
+      <fields>
+        <field name="Footprint">CC7812:M3_NPTH</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="CC7812" part="Hole" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CC7812_RevB.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6d8fde3f-5fed-507f-a984-13ea7fd9371a</tstamps>
+    </comp>
+    <comp ref="H3">
+      <value>M3 NPTH</value>
+      <footprint>CC7812:M3_NPTH</footprint>
+      <fields>
+        <field name="Footprint">CC7812:M3_NPTH</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="CC7812" part="Hole" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CC7812_RevB.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>82d1f0a9-0c4c-5ab2-8a13-d28109575ce6</tstamps>
+    </comp>
+    <comp ref="H4">
+      <value>M3 NPTH</value>
+      <footprint>CC7812:M3_NPTH</footprint>
+      <fields>
+        <field name="Footprint">CC7812:M3_NPTH</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="CC7812" part="Hole" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CC7812_RevB.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>95518c17-0a93-5acb-9df2-476e03a36eaa</tstamps>
+    </comp>
+    <comp ref="HS1">
+      <value>SK129 50.8 STS</value>
+      <footprint>CC7812:SK129_STS_25p4</footprint>
+      <datasheet>https://datasheet.octopart.com/10019199-Fischer-Elektronik-datasheet-170007990.pdf</datasheet>
+      <description>Fischer SK 129 50,8 STS, 5.3 K/W nominal; 25.4 mm fixing pin spacing</description>
+      <fields>
+        <field name="Footprint">CC7812:SK129_STS_25p4</field>
+        <field name="Datasheet">https://datasheet.octopart.com/10019199-Fischer-Elektronik-datasheet-170007990.pdf</field>
+        <field name="Description">Fischer SK 129 50,8 STS, 5.3 K/W nominal; 25.4 mm fixing pin spacing</field>
+      </fields>
+      <libsource lib="CC7812" part="Mechanical" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CC7812_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>29812da6-5403-5c2b-95fb-8d8880bc42ce</tstamps>
+    </comp>
+    <comp ref="J1">
+      <value>20 VAC 50 Hz</value>
+      <footprint>CC7812:MKDS_2_5p08</footprint>
+      <datasheet>https://www.phoenixcontact.com/us/products/1715721</datasheet>
+      <description>Phoenix Contact 1715721</description>
+      <fields>
+        <field name="Footprint">CC7812:MKDS_2_5p08</field>
+        <field name="Datasheet">https://www.phoenixcontact.com/us/products/1715721</field>
+        <field name="Description">Phoenix Contact 1715721</field>
+      </fields>
+      <libsource lib="CC7812" part="AC2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CC7812_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1a64b58a-579f-56c5-abbf-151fbcd69fc4</tstamps>
+    </comp>
+    <comp ref="J2">
+      <value>EXT LOAD</value>
+      <footprint>CC7812:MKDS_2_5p08</footprint>
+      <datasheet>https://www.phoenixcontact.com/us/products/1715721</datasheet>
+      <description>Phoenix Contact 1715721</description>
+      <fields>
+        <field name="Footprint">CC7812:MKDS_2_5p08</field>
+        <field name="Datasheet">https://www.phoenixcontact.com/us/products/1715721</field>
+        <field name="Description">Phoenix Contact 1715721</field>
+      </fields>
+      <libsource lib="CC7812" part="Load2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CC7812_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fd8673bf-447b-50e1-8902-6c7651d7bad4</tstamps>
+    </comp>
+    <comp ref="J3">
+      <value>EXT / LOAD</value>
+      <footprint>CC7812:HDR_3_2p54</footprint>
+      <description>2.54 mm 1x3 male header + one 2-way shunt</description>
+      <fields>
+        <field name="Footprint">CC7812:HDR_3_2p54</field>
+        <field name="Datasheet"/>
+        <field name="Description">2.54 mm 1x3 male header + one 2-way shunt</field>
+      </fields>
+      <libsource lib="CC7812" part="Selector" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CC7812_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eb0d2d2c-4b4b-5253-ac66-b62e3235d5f9</tstamps>
+    </comp>
+    <comp ref="R1">
+      <value>12R / 5W 1%</value>
+      <footprint>CC7812:AXIAL_5W_35</footprint>
+      <datasheet>https://www.ohmite.com/catalog/40-series/45F12RE/</datasheet>
+      <description>Ohmite 45F12RE, 12 ohm, 5 W, 1%</description>
+      <fields>
+        <field name="Footprint">CC7812:AXIAL_5W_35</field>
+        <field name="Datasheet">https://www.ohmite.com/catalog/40-series/45F12RE/</field>
+        <field name="Description">Ohmite 45F12RE, 12 ohm, 5 W, 1%</field>
+      </fields>
+      <libsource lib="CC7812" part="Res_H" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CC7812_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d82e4c51-8ca7-5fbf-92f6-962defaef166</tstamps>
+    </comp>
+    <comp ref="R2">
+      <value>12R / 5W 1%</value>
+      <footprint>CC7812:AXIAL_5W_35</footprint>
+      <datasheet>https://www.ohmite.com/catalog/40-series/45F12RE/</datasheet>
+      <description>Ohmite 45F12RE, 12 ohm, 5 W, 1%</description>
+      <fields>
+        <field name="Footprint">CC7812:AXIAL_5W_35</field>
+        <field name="Datasheet">https://www.ohmite.com/catalog/40-series/45F12RE/</field>
+        <field name="Description">Ohmite 45F12RE, 12 ohm, 5 W, 1%</field>
+      </fields>
+      <libsource lib="CC7812" part="Res_H" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CC7812_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c5c1989d-92db-5c78-a931-de6e2debead8</tstamps>
+    </comp>
+    <comp ref="R3">
+      <value>4.7k / 1W</value>
+      <footprint>CC7812:AXIAL_1W_15p24</footprint>
+      <description>Axial bleeder; body &lt;= 12 x 4.5 mm, bend to 15.24 mm</description>
+      <fields>
+        <field name="Footprint">CC7812:AXIAL_1W_15p24</field>
+        <field name="Datasheet"/>
+        <field name="Description">Axial bleeder; body &lt;= 12 x 4.5 mm, bend to 15.24 mm</field>
+      </fields>
+      <libsource lib="CC7812" part="Res_V" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CC7812_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>570f0add-e0eb-5c44-94a6-b14e45bdf058</tstamps>
+    </comp>
+    <comp ref="RL1">
+      <value>15R / 10W</value>
+      <footprint>CC7812:AXIAL_10W_56</footprint>
+      <datasheet>https://www.digikey.com/en/products/detail/yageo/SQP10AJB-15R/18739</datasheet>
+      <description>Yageo SQP10AJB-15R; cement body 48 x 9.5 mm</description>
+      <fields>
+        <field name="Footprint">CC7812:AXIAL_10W_56</field>
+        <field name="Datasheet">https://www.digikey.com/en/products/detail/yageo/SQP10AJB-15R/18739</field>
+        <field name="Description">Yageo SQP10AJB-15R; cement body 48 x 9.5 mm</field>
+      </fields>
+      <libsource lib="CC7812" part="Res_V" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CC7812_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>08c06d11-2874-5b7a-b10e-17a313855488</tstamps>
+    </comp>
+    <comp ref="TP1">
+      <value>FILT</value>
+      <footprint>CC7812:TP_PTH</footprint>
+      <description>1.0 mm PTH; solder loop or probe pad</description>
+      <fields>
+        <field name="Footprint">CC7812:TP_PTH</field>
+        <field name="Datasheet"/>
+        <field name="Description">1.0 mm PTH; solder loop or probe pad</field>
+      </fields>
+      <libsource lib="CC7812" part="Probe" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CC7812_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1fa20963-adac-5e4b-8cff-bbf571f8780f</tstamps>
+    </comp>
+    <comp ref="TP2">
+      <value>0V</value>
+      <footprint>CC7812:TP_PTH</footprint>
+      <description>1.0 mm PTH; solder loop or probe pad</description>
+      <fields>
+        <field name="Footprint">CC7812:TP_PTH</field>
+        <field name="Datasheet"/>
+        <field name="Description">1.0 mm PTH; solder loop or probe pad</field>
+      </fields>
+      <libsource lib="CC7812" part="Probe" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CC7812_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b0ad5d90-30d0-5e05-a10a-5c68ed8f187d</tstamps>
+    </comp>
+    <comp ref="TP3">
+      <value>REG</value>
+      <footprint>CC7812:TP_PTH</footprint>
+      <description>1.0 mm PTH; solder loop or probe pad</description>
+      <fields>
+        <field name="Footprint">CC7812:TP_PTH</field>
+        <field name="Datasheet"/>
+        <field name="Description">1.0 mm PTH; solder loop or probe pad</field>
+      </fields>
+      <libsource lib="CC7812" part="Probe" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CC7812_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>daa068de-a47f-56a6-94eb-7f76ca4954ca</tstamps>
+    </comp>
+    <comp ref="TP4">
+      <value>COM</value>
+      <footprint>CC7812:TP_PTH</footprint>
+      <description>1.0 mm PTH; solder loop or probe pad</description>
+      <fields>
+        <field name="Footprint">CC7812:TP_PTH</field>
+        <field name="Datasheet"/>
+        <field name="Description">1.0 mm PTH; solder loop or probe pad</field>
+      </fields>
+      <libsource lib="CC7812" part="Probe" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CC7812_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>11a2cdce-0678-5fea-88c4-ddc965086ba5</tstamps>
+    </comp>
+    <comp ref="U1">
+      <value>L7812CV</value>
+      <footprint>CC7812:TO220_V</footprint>
+      <datasheet>https://www.st.com/resource/en/datasheet/l78.pdf</datasheet>
+      <description>ST L7812CV, tab = COM</description>
+      <fields>
+        <field name="Footprint">CC7812:TO220_V</field>
+        <field name="Datasheet">https://www.st.com/resource/en/datasheet/l78.pdf</field>
+        <field name="Description">ST L7812CV, tab = COM</field>
+      </fields>
+      <libsource lib="CC7812" part="L7812" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CC7812_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2d390c2b-2150-595f-81ab-c08fdec93c18</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="CC7812" part="AC2">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">AC2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="CC7812" part="Cap">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Cap</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="CC7812" part="Cap_Polar">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Cap_Polar</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="CC7812" part="Diode">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Diode</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="CC7812" part="Fuse">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Fuse</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="CC7812" part="Hole">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Hole</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+    </libpart>
+    <libpart lib="CC7812" part="L7812">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">L7812</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="COM" type="power_in"/>
+        <pin num="3" name="OUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="CC7812" part="Load2">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Load2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="0V" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="CC7812" part="Mechanical">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Mechanical</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+    </libpart>
+    <libpart lib="CC7812" part="Probe">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Probe</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="CC7812" part="Res_H">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Res_H</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="CC7812" part="Res_V">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Res_V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="CC7812" part="Selector">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Selector</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="EXT" type="passive"/>
+        <pin num="2" name="COM" type="passive"/>
+        <pin num="3" name="RL" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="CC7812">
+      <uri>C:\Users\曲梓铭\Documents\Codex\2026-12-18\new-chat-7\work\cc7812\native/CC7812.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/0V">
+      <node ref="C1" pin="2" pinfunction="-" pintype="passive"/>
+      <node ref="D3" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D4" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="0V" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="RL1" pin="2" pintype="passive"/>
+      <node ref="TP2" pin="1" pintype="passive"/>
+    </net>
+    <net code="2" name="/AC_A">
+      <node ref="D1" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="F1" pin="2" pintype="passive"/>
+    </net>
+    <net code="3" name="/AC_B">
+      <node ref="D2" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D4" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="J1" pin="2" pintype="passive"/>
+    </net>
+    <net code="4" name="/AC_IN">
+      <node ref="F1" pin="1" pintype="passive"/>
+      <node ref="J1" pin="1" pintype="passive"/>
+    </net>
+    <net code="5" name="/COM">
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="COM" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="TP4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="COM" pintype="power_in"/>
+    </net>
+    <net code="6" name="/EXT">
+      <node ref="J2" pin="1" pinfunction="+" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="EXT" pintype="passive"/>
+    </net>
+    <net code="7" name="/FILT">
+      <node ref="C1" pin="1" pinfunction="+" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="D2" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="D5" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="TP1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="IN" pintype="power_in"/>
+    </net>
+    <net code="8" name="/LOAD_INT">
+      <node ref="J3" pin="3" pinfunction="RL" pintype="passive"/>
+      <node ref="RL1" pin="1" pintype="passive"/>
+    </net>
+    <net code="9" name="/REG">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="D5" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="TP3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="OUT" pintype="power_out"/>
+    </net>
+    <net code="10" name="/RS_MID">
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+    </net>
+  </nets>
+</export>

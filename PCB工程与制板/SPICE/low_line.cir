@@ -1,0 +1,34 @@
+7812 floating current source, revision B -- low_line
+* Isolated 50 Hz secondary; no mains wiring is represented.
+.param VSEC=19.8 CB=3760u VSET=12.6
+.param RSENSE=23.76 RLOAD=15.75 IQ=0.008 RSEC=0.95
+.param ESR=0.08 PHASE=0
+Vsec src ac_b SIN(0 {sqrt(2)*VSEC} 50 0 0 {PHASE})
+Rsec src coil {RSEC}
+Lsec coil j1_a 300u
+Vsense j1_a fuse_in 0
+Rfuse fuse_in ac_a 32m
+Rref ac_b 0 1G
+D1 ac_a filt SB560_REF
+D2 ac_b filt SB560_REF
+D3 0 ac_a SB560_REF
+D4 0 ac_b SB560_REF
+* Approximate 60 V, 5 A Schottky forward characteristic; not a vendor model.
+.model SB560_REF D(IS=4u N=1.08 RS=0.048 CJO=500p BV=60 IBV=0.5m EG=0.69 XTI=2)
+Cbulk c_top 0 {CB}
+Resr filt c_top {ESR}
+Rbleed filt 0 4.7k
+CbypIN filt common 330n
+CbypOUT regp common 100n
+D5 regp filt SB560_REF
+Breg vtemp common V=max(0,min({VSET}+0.001*(v(filt,common)-19),v(filt,common)-2.50))
+Vireg vtemp vser 0
+Rout vser regp 30m
+Binput filt common I=max(0,i(Vireg))+{IQ}*min(1,max(0,v(filt,common)/7))
+Rs regp common {RSENSE}
+RL common 0 {RLOAD}
+.temp 0
+.options method=gear maxord=2 reltol=0.0005 abstol=1e-9
+.save v(filt) v(common) v(regp) v(j1_a) v(ac_b) v(c_top) i(Vsense) i(Vireg)
+.tran 5u 650m 0 10u uic
+.end
